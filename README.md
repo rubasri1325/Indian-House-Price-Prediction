@@ -119,3 +119,17 @@ GitHub: [rubasri1325](https://github.com/rubasri1325)
 
 ## 📌 Note
 The predicted prices are machine learning estimates and should not be treated as official property valuations.
+
+## 📸 Project Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Prediction Result
+![Prediction Result](screenshots/prediction.png)
+
+### Analytics Dashboard
+![Analytics Dashboard](screenshots/analytics.png)
+
+### Dataset Features
+![Dataset Features](screenshots/features.png)
