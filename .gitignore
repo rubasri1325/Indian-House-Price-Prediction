@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 dashboard_bundle.pkl
+.streamlit/secrets.toml
